@@ -1,8 +1,7 @@
-Diff Details
+# Diff Details
 
-The `git diff` format is the evolution of the unified format, proposed to bridge the BSD and GNU diff formats.
+The `git diff` format is the evolution of the [unified format](http://www.gnu.org/software/diffutils/manual/diffutils.html#Unified-Format), proposed to bridge the BSD and GNU diff formats.
 
-* http://www.gnu.org/software/diffutils/manual/diffutils.html#Unified-Format
 
 ## Hunks
 
@@ -32,3 +31,9 @@ However there is also a bunch of language specific patterns used in userdiff.c: 
 
 
 ![image](https://cloud.githubusercontent.com/assets/39191/13646604/0b86d96e-e5e5-11e5-9ff6-4280b4fae393.png)
+
+
+**Issues where we dug into the formats**:
+
+* [Should we change how hunk headers look? · Issue #100 · so-fancy/diff-so-fancy](https://github.com/so-fancy/diff-so-fancy/issues/100)
+* [line number of diff is incorrect. · Issue #120 · so-fancy/diff-so-fancy](https://github.com/so-fancy/diff-so-fancy/issues/120)
